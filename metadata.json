@@ -1,0 +1,6 @@
+{
+  "name": "FaceTilt",
+  "description": "Rotates your screen to match your face orientation using the front-facing camera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

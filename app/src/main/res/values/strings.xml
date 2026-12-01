@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">FaceTilt</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_tuning">Tuning</string>
+    <string name="nav_guide">Setup</string>
+
+    <string name="status_active_system">System-Wide Active</string>
+    <string name="status_active_in_app">In-App Tracking</string>
+    <string name="status_paused">Tracking Paused</string>
+    <string name="status_camera_needed">Camera Permission Needed</string>
+
+    <string name="action_start_service">Start System Rotation</string>
+    <string name="action_stop_service">Stop System Rotation</string>
+    <string name="action_grant_camera">Grant Camera</string>
+    <string name="action_grant_write_settings">Enable System Control</string>
+    <string name="action_grant_notifications">Enable Notification</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+
+    <string name="orientation_0">Portrait (0°)</string>
+    <string name="orientation_90">Landscape Left (90°)</string>
+    <string name="orientation_180">Reverse Portrait (180°)</string>
+    <string name="orientation_270">Landscape Right (270°)</string>
+
+    <string name="label_face_locked">Face Locked</string>
+    <string name="label_no_face">Looking for Face…</string>
+    <string name="label_holding_transition">Hold to Rotate…</string>
+    <string name="label_eye_tilt">Eye Tilt</string>
+    <string name="label_screen_target">Target</string>
+    <string name="label_allowed_orientations">Allowed Orientations</string>
+    <string name="label_in_app_preview">In-App Live Rotation</string>
+    <string name="desc_in_app_preview">Rotates FaceTilt immediately while testing, even before granting system-wide control</string>
+    <string name="label_camera_preview">Show Camera Feed</string>
+    <string name="desc_camera_preview">Toggle live front camera viewfinder or minimal horizon dial</string>
+
+    <string name="banner_write_settings_title">System-Wide Rotation Ready to Enable</string>
+    <string name="banner_write_settings_body">Allow Modify System Settings so FaceTilt can rotate your home screen and other apps automatically.</string>
+
+    <string name="tuning_title">Detection &amp; Comfort Tuning</string>
+    <string name="tuning_subtitle">Fine-tune how quickly and decisively FaceTilt responds when you shift position.</string>
+    <string name="tuning_threshold_title">Tilt Trigger Angle</string>
+    <string name="tuning_threshold_desc">Minimum head tilt past upright before switching orientation</string>
+    <string name="tuning_delay_title">Hold Delay</string>
+    <string name="tuning_delay_desc">How long your head must hold a new angle before rotating</string>
+    <string name="tuning_power_title">Scan Cadence</string>
+    <string name="tuning_power_eco">Eco (1.5 fps)</string>
+    <string name="tuning_power_balanced">Balanced (4 fps)</string>
+    <string name="tuning_power_fluid">Fluid (10 fps)</string>
+    <string name="tuning_allow_upside_down">Allow Upside-Down (180°)</string>
+    <string name="tuning_allow_upside_down_desc">Include reverse portrait when tilting completely inverted</string>
+    <string name="tuning_restore_auto">Restore Auto-Rotate on Stop</string>
+    <string name="tuning_restore_auto_desc">Return Android accelerometer rotation to its previous state when paused</string>
+    <string name="tuning_invert_axis">Invert Tilt Axis</string>
+    <string name="tuning_invert_axis_desc">Flip rotation direction if your device sensor axis is reversed</string>
+
+    <string name="guide_title">Setup &amp; Permissions</string>
+    <string name="guide_hero_desc">Built for comfortable side-lying reading and hands-free viewing. FaceTilt aligns the screen to your eyes using 100% on-device face detection.</string>
+    <string name="perm_camera_title">Front Camera Access</string>
+    <string name="perm_camera_desc">Required to read your head angle in real time. Frames never leave your device.</string>
+    <string name="perm_system_title">Modify System Settings</string>
+    <string name="perm_system_desc">Lets FaceTilt update Android\'s USER_ROTATION across all apps.</string>
+    <string name="perm_notif_title">Active Tracking Notification</string>
+    <string name="perm_notif_desc">Shows when background rotation is running with quick Pause and Stop controls.</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_missing">Action Needed</string>
+
+    <string name="tip_privacy_title">100% On-Device Privacy</string>
+    <string name="tip_privacy_body">FaceTilt processes camera frames in memory with Google ML Kit and never stores photos or sends data over the network.</string>
+    <string name="tip_override_title">Why Some Apps Stay Portrait</string>
+    <string name="tip_override_body">FaceTilt controls Android\'s system user rotation. Apps that explicitly lock themselves to portrait or landscape ignore system rotation settings.</string>
+
+    <string name="notif_channel_name">Face Rotation Service</string>
+    <string name="notif_channel_desc">Keeps front-camera face orientation tracking active across apps</string>
+    <string name="notif_title_active">FaceTilt Active</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="cd_hero_illustration">Illustration of someone lying on their side while their phone rotates to align with their face</string>
+    <string name="cd_camera_preview">Front camera live face alignment viewfinder</string>
+    <string name="cd_horizon_dial">Live face orientation horizon dial</string>
+</resources>
